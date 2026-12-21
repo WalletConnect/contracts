@@ -151,7 +151,7 @@ We welcome contributions! Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for gu
 - **Discord**: [Join our Discord](https://discord.gg/walletconnectnetwork)
 - **Forum**: [Governance Forum](https://governance.walletconnect.network/)
 - **Twitter**: [@walletconnect](https://x.com/walletconnect)
-- **Blog**: [walletconnect.com/blog](https://https://walletconnect.com/blog)
+- **Blog**: [walletconnect.com/blog](https://walletconnect.com/blog)
 
 ## Documentation
 
